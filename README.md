@@ -25,22 +25,9 @@ python main.py
 
 Selecciona la cámara o carga un video/imagen local. Usa Detener para finalizar el procesamiento.
 
-## Cómo se desarrolló
-
-<!-- Completar con la explicación personal del desarrollo, decisiones y pruebas. -->
-
-## Arquitectura y metodología
-
-<!-- Añadir diagramas y explicar las etapas del algoritmo. -->
-
-## Resultados
-
-<!-- Añadir capturas, pruebas y resultados propios. -->
 
 ## Limitaciones
 
 Simulación educativa: no controla motores ni frenos. El trapecio es fijo y la posición vertical es una aproximación, no una medición de distancia. El umbral original es superior a 0.4. El código original no implementa el módulo de anomalías descrito en el prompt del informe. Las maniobras son ilustrativas y no deben utilizarse para conducir. No se ha validado la ejecución gráfica ni la inferencia en este entorno.
 
-## Créditos
 
-Proyecto grupal: Joseline Huaman, Mateo Nuñez, Gabriela Rayme y Juan Diego Russo Cami.
